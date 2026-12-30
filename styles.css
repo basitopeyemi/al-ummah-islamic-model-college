@@ -30,8 +30,8 @@
   --ink-400: #8590A0;
 
   /* Typography */
-  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   /* Layout */
   --container-max: 1180px;
@@ -81,7 +81,8 @@ button, input, select, textarea {
 h1, h2, h3, h4 {
   font-family: var(--font-serif);
   color: var(--ink-900);
-  line-height: 1.2;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
   margin-top: 0;
 }
 
