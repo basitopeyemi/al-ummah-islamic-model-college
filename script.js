@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       setStatus(
         'success',
-        `Thank you, ${data.parentName}. Your inquiry for ${data.classLevel} has been recorded. For immediate assistance, please call our Admissions Office on 08059371002.`
+        `Thank you, ${data.parentName}. Your inquiry for ${data.classLevel} has been recorded. For immediate assistance, please message our Admissions Office on WhatsApp at 08059371002.`
       );
       showToast('Inquiry submitted successfully.');
       inquiryForm.reset();
